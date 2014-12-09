@@ -25,7 +25,7 @@ To-do
 * Package
 * Manage
 * Castor -> EOS
-* Implement cleaning
+* Clean successfully transferred and handled files
 * Handle ErrorStream and EventDisplay
 * Handle various destinations (DQM, ECAL, EventDisplay, scratch, null)
 
