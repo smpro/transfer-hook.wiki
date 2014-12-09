@@ -3,8 +3,35 @@
 ## Mid-week Global Run 9
 8-12 Dec 2014
 
+Priorities
+* Try to plug in trigger scalers
+* Investigate open run 231027 that needs to be processed with priority
+* Use judgement to debug other open issues
+* Implement to-do items
+
 Issues
-* CopyManager machine crippled by OM killer
-* CMSSW version from run info DB fails to be retrieved -> UNKNOWN
+* CopyManager machine crippled by OM killer (fixed)
+* FIXME: CMSSW version from run info DB fails to be retrieved -> UNKNOWN
 * Run closure preceding merging of empty files leads to an cx_Oracle.IntegrityError exception thrown in the transfers when they attempt to insert the lumi section record already inserted by the EOR bookkeeping. FIXME: Hot patch is prone to inconsistency when this happens for non-empty lumis 
-* Obsorve "lumi bubbles" in closed runs
+* FIXME: Obsorve "lumi bubbles" in closed runs
+* FIXME: There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
+
+To-do
+* Honor transfer flag
+* Include checksums in the Tier0 notifications
+* Use Python standard library for transfer logging
+* Implement config files and command-line arguments for both transfers and bookkeeping
+* Servicify
+* Package
+* Manage
+* Castor -> EOS
+* Implement cleaning of 
+
+Release Notes
+* Bookkeeping is fully automated
+* Open run notifications are sent to Tier0
+* CMSSW version is almost automated
+* Transfer flag is almost honored
+* Trigger scalers are almost monitored
+
+
