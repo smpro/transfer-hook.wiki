@@ -25,7 +25,9 @@ To-do
 * Package
 * Manage
 * Castor -> EOS
-* Implement cleaning of 
+* Implement cleaning
+* Handle ErrorStream and EventDisplay
+* Handle various destinations (DQM, ECAL, EventDisplay, scratch, null)
 
 Release Notes
 * Bookkeeping is fully automated
