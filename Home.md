@@ -11,10 +11,11 @@ Priorities
 
 Issues
 * CopyManager machine crippled by OM killer (fixed)
-* FIXME: CMSSW version from run info DB fails to be retrieved -> UNKNOWN
+* CMSSW version from run info DB fails to be retrieved -> UNKNOWN
 * Run closure preceding merging of empty files leads to an cx_Oracle.IntegrityError exception thrown in the transfers when they attempt to insert the lumi section record already inserted by the EOR bookkeeping. FIXME: Hot patch is prone to inconsistency when this happens for non-empty lumis 
-* FIXME: Obsorve "lumi bubbles" in closed runs
-* FIXME: There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
+* Obsorve "lumi bubbles" in closed runs
+* There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
+* Runs sometimes do not get closed because the open run record is missing
 
 To-do
 * Honor transfer flag
