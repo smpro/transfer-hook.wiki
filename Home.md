@@ -30,6 +30,9 @@ To-do
 * Clean successfully transferred and handled files
 * Handle ErrorStream and EventDisplay
 * Handle various destinations (DQM, ECAL, EventDisplay, scratch, null)
+* merge watchAndInject and eor into a single process
+    * simpler, possible
+    * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
 
 Release Notes
 * Bookkeeping is fully automated
@@ -37,4 +40,6 @@ Release Notes
 * CMSSW version is almost automated
 * Transfer flag is almost honored
 * Trigger scalers are almost monitored
+* Added protection in bookkeeper against IntegrityError exception due to a lumi record insertion by the transfers after the eor inspected the jsn files
+* Added protection in watchAndInject against IntegrityError exception during a lumi record insertion due to jsn files with zero processed events arriving after run closure
 
