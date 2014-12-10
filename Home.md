@@ -31,9 +31,10 @@ To-do
 * Clean successfully transferred and handled files
 * Handle ErrorStream and EventDisplay
 * Handle various destinations (DQM, ECAL, EventDisplay, scratch, null)
-* merge watchAndInject and eor into a single process
+* Merge watchAndInject and eor into a single process
     * simpler, possible
     * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
+* Reduce logging verbosity of watchAndInject
 
 Release Notes
 * Bookkeeping is fully automated
