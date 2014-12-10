@@ -17,6 +17,7 @@ Issues
 * There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
 * Runs sometimes do not get closed because the open run record is missing
 * The insertion of HLT scalars in the DB fails because of a missing record the parent table hlt_supervisor_lumisections_v3, run-1 code is at https://svnweb.cern.ch/trac/rcms/browser/functionmanagers/daq/trunk/daq/hlts/src/rcms/fm/app/hltdbacc/Hltdbacc.java
+* It seems that runs are sometimes not opened and then the update statement to close them fails.
 
 To-do
 * Honor transfer flag
@@ -41,5 +42,6 @@ Release Notes
 * Transfer flag is almost honored
 * Trigger scalers are almost monitored
 * Added protection in bookkeeper against IntegrityError exception due to a lumi record insertion by the transfers after the eor inspected the jsn files
-* Added protection in watchAndInject against IntegrityError exception during a lumi record insertion due to jsn files with zero processed events arriving after run closure
+* Added protection in watchAndInject against IntegrityError exception during a lumi record insertion due to jsn files with zero processed events arriving after run closure.
+* Added protection in bookkeeper against failure to close run when the run was never opened.
 
