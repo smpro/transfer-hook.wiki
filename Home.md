@@ -16,6 +16,7 @@ Issues
 * Obsorve "lumi bubbles" in closed runs
 * There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
 * Runs sometimes do not get closed because the open run record is missing
+* The insertion of HLT scalars in the DB fails because of a missing record the parent table hlt_supervisor_lumisections_v3, run-1 code is at https://svnweb.cern.ch/trac/rcms/browser/functionmanagers/daq/trunk/daq/hlts/src/rcms/fm/app/hltdbacc/Hltdbacc.java
 
 To-do
 * Honor transfer flag
@@ -36,5 +37,4 @@ Release Notes
 * CMSSW version is almost automated
 * Transfer flag is almost honored
 * Trigger scalers are almost monitored
-
 
