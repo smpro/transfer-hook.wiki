@@ -15,6 +15,7 @@ Issues
 * Run closure preceding merging of empty files leads to an cx_Oracle.IntegrityError exception thrown in the transfers when they attempt to insert the lumi section record already inserted by the EOR bookkeeping. FIXME: Hot patch is prone to inconsistency when this happens for non-empty lumis 
 * Observe "lumi bubbles" in closed runs
 * There are spurious EoLS records (missing bookkeeping for some files?) for runs 2310{87,91,93}.
+* Runs 231024, 231027, 231091, 231093, 231120 are not being processed by T0.
 * Runs sometimes do not get closed because the open run record is missing
 * The insertion of HLT scalars in the DB fails because of a missing record the parent table hlt_supervisor_lumisections_v3, run-1 code is at https://svnweb.cern.ch/trac/rcms/browser/functionmanagers/daq/trunk/daq/hlts/src/rcms/fm/app/hltdbacc/Hltdbacc.java
 * It seems that runs are sometimes not opened and then the update statement to close them fails.
