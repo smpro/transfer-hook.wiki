@@ -19,6 +19,22 @@ Issues
 * Runs sometimes do not get closed because the open run record is missing
 * The insertion of HLT scalars in the DB fails because of a missing record the parent table hlt_supervisor_lumisections_v3, run-1 code is at https://svnweb.cern.ch/trac/rcms/browser/functionmanagers/daq/trunk/daq/hlts/src/rcms/fm/app/hltdbacc/Hltdbacc.java
 * It seems that runs are sometimes not opened and then the update statement to close them fails.
+* Some runs never reach the full completeness condition:
+    * 231285 - eventsTotalRun = 6225, eventsInputBUs = eventsInputFUs = 6224, eventsStreamInput = 3660 (all 6 streams). It seems that this run had 2 lumis and only 1 got merged. The mergeMacro open area contains the files for the 2nd lumi. All except RPC 
+    * 231309
+    * 231324
+    * 231336
+    * 231360
+    * 231414
+    * 231428
+    * 231448
+    * 231521
+    * 231523
+    * 231525
+    * 231527
+    * 231530
+    * 231562
+
 
 To-do
 * Honor transfer flag
