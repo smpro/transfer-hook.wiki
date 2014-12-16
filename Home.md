@@ -52,4 +52,5 @@ Release Notes
 * Added protection in bookkeeper against IntegrityError exception due to a lumi record insertion by the transfers after the eor inspected the jsn files
 * Added protection in watchAndInject against IntegrityError exception during a lumi record insertion due to jsn files with zero processed events arriving after run closure.
 * Added protection in bookkeeper against failure to close run when the run was never opened.
+* Transferred 12738 lumisections across ca. 5 streams.
 
