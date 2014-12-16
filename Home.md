@@ -20,24 +20,11 @@ Issues
 * The insertion of HLT scalars in the DB fails because of a missing record the parent table hlt_supervisor_lumisections_v3, run-1 code is at https://svnweb.cern.ch/trac/rcms/browser/functionmanagers/daq/trunk/daq/hlts/src/rcms/fm/app/hltdbacc/Hltdbacc.java
 * It seems that runs are sometimes not opened and then the update statement to close them fails.
 * Some runs never reach the full completeness condition:
-    * 231285 - eventsTotalRun = 6225, eventsInputBUs = eventsInputFUs = 6224, eventsStreamInput = 3660 (all 6 streams). It seems that this run had 2 lumis and only 1 got merged. The mergeMacro open area contains the files for the 2nd lumi. All except RPC 
-    * 231309
-```{json}
-{"isComplete": false, "eventsInputBUs": 1077971, "eventsStreamInput": {"streamTrackerCalibration": [8843], "streamExpressCosmics": [43222], "streamNanoDST": [45562], "streamA": [68661], "streamCalibration": [45562], "streamRPCMON": [31829]}, "numberBoLSFiles": 64, "eventsTotalRun": 1077971, "eventsStreamBadInput": {}, "numberMiniEoRFiles": 4, "eventsInputFUs": 1077971}
-```
-    * 231324
-    * 231336
-    * 231360
-    * 231414
-    * 231428
-    * 231448
-    * 231521
-    * 231523
-    * 231525
-    * 231527
-    * 231530
-    * 231562
-
+    * 231285 - eventsTotalRun = 6225, eventsInputBUs = eventsInputFUs = 6224, eventsStreamInput = 3660 (all 6 streams). It seems that this run had 2 lumis and only 1 got merged. The mergeMacro open area contains the files for the 2nd lumi.
+    * 231309 - JSON: ``{"isComplete": false, "eventsInputBUs": 1077971, "eventsStreamInput": {"streamTrackerCalibration": [8843], "streamExpressCosmics": [43222], "streamNanoDST": [45562], "streamA": [68661], "streamCalibration": [45562], "streamRPCMON": [31829]}, "numberBoLSFiles": 64, "eventsTotalRun": 1077971, "eventsStreamBadInput": {}, "numberMiniEoRFiles": 4, "eventsInputFUs": 1077971}
+``
+    * 231530 - JSON: ``{"isComplete": false, "eventsInputBUs": 211608, "eventsStreamInput": {"streamTrackerCalibration": [210146], "streamExpressCosmics": [210146], "streamNanoDST": [210146], "streamA": [210146], "streamCalibration": [210146], "streamRPCMON": [210146]}, "numberBoLSFiles": 0, "eventsTotalRun": 211613, "eventsStreamBadInput": {}, "numberMiniEoRFiles": 4, "eventsInputFUs": 211608}``
+    * 231562 - JSON: ``{"isComplete": false, "eventsInputBUs": 167176, "eventsStreamInput": {"streamTrackerCalibration": [165751], "streamExpressCosmics": [165751], "streamNanoDST": [165751], "streamA": [165751], "streamRPCMON": [165751], "streamCalibration": [165751]}, "numberBoLSFiles": 0, "eventsTotalRun": 167177, "eventsStreamBadInput": {}, "numberMiniEoRFiles": 4, "eventsInputFUs": 167176}``
 
 To-do
 * Honor transfer flag
