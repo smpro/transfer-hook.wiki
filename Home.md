@@ -22,6 +22,9 @@ Issues
 * Some runs never reach the full completeness condition:
     * 231285 - eventsTotalRun = 6225, eventsInputBUs = eventsInputFUs = 6224, eventsStreamInput = 3660 (all 6 streams). It seems that this run had 2 lumis and only 1 got merged. The mergeMacro open area contains the files for the 2nd lumi. All except RPC 
     * 231309
+```{json}
+{"isComplete": false, "eventsInputBUs": 1077971, "eventsStreamInput": {"streamTrackerCalibration": [8843], "streamExpressCosmics": [43222], "streamNanoDST": [45562], "streamA": [68661], "streamCalibration": [45562], "streamRPCMON": [31829]}, "numberBoLSFiles": 64, "eventsTotalRun": 1077971, "eventsStreamBadInput": {}, "numberMiniEoRFiles": 4, "eventsInputFUs": 1077971}
+```
     * 231324
     * 231336
     * 231360
