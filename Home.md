@@ -42,6 +42,7 @@ To-do
     * simpler, possible
     * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
 * Reduce logging verbosity of watchAndInject
+* Use pyconfig for configuration
 
 Release Notes
 * Bookkeeping is fully automated
