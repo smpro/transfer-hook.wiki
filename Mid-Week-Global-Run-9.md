@@ -1,7 +1,5 @@
-http://www.jejik.com/articles/2007/02/a_simple_unix_linux_daemon_in_python/
-
 # Mid-Week Global Run 9
-## Introducition
+## Introduction
 * 8-12 Dec 2014
 * Transferred 12738 lumisections across ca. 5 streams.
 
