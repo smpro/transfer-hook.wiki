@@ -1,15 +1,14 @@
-# Mid-Week Global Run 9
-## Introduction
+# Introduction
 * 8-12 Dec 2014
 * Transferred 12738 lumisections across ca. 5 streams.
 
-## Priorities
+# Priorities
 * Try to plug in trigger scalers
 * Investigate open run 231027 that needs to be processed with priority
 * Use judgement to debug other open issues
 * Implement to-do items
 
-## Release Notes
+# Release Notes
 * Bookkeeping is fully automated
 * Open run notifications are sent to Tier0
 * CMSSW version is almost automated
@@ -19,7 +18,7 @@
 * Added protection in watchAndInject against IntegrityError exception during a lumi record insertion due to jsn files with zero processed events arriving after run closure.
 * Added protection in bookkeeper against failure to close run when the run was never opened.
 
-## Issues
+# Issues
 * CopyManager machine crippled by OM killer (fixed)
 * CMSSW version from run info DB fails to be retrieved -> UNKNOWN
 * Run closure preceding merging of empty files leads to an cx_Oracle.IntegrityError exception thrown in the transfers when they attempt to insert the lumi section record already inserted by the EOR bookkeeping. FIXME: Hot patch is prone to inconsistency when this happens for non-empty lumis 
