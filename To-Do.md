@@ -1,3 +1,6 @@
+* Require that the number of MiniEoR files is the same as the number of ini files in macroeor
+* Veto eventsRunTotal < eventsInputStreams in macroeor
+* Only transfer runs with some data
 * Include checksums in the Tier0 notifications
 * Use Python standard library for transfer logging
 * Implement config files and command-line arguments for both transfers and bookkeeping
