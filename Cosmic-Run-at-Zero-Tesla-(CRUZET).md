@@ -13,8 +13,9 @@
 * Observed a bug with transfers to ECAL and DQM - the same file may be submitted for asynchronous copy multiple times if the copy takes longer than the watcher iteration (fixed)
 * A new bug introduced fixing the above bug - DQM files were sent to ECAL
 # Issues - week 10
-* Runs are sometimes not properly opened.
-* The offline people are confused by runs with no data, e.g. 236346, *360, *401, *535
+* Runs are sometimes not properly opened. This was tracked down to a missing call to the DB connection commit function in cases where in the first iteration over the run folder including some data had no data for streams to be transferred to the Tier0. (fixed - pending validation)
+* The offline people are confused by runs with no data, e.g. 236346, *360, *401, *535. They expect trigger scalers in WBM and processing jobs on the Tier0 and are surprised these do not occur.
+* The trigger scalars are same times inserted in WBM with a long delay. For instance run 236764 started at 21:23 CET and stopped at 21:49 CET and the trigger scalars were inserted between 22:56 and 23:05 CET, that is with more than an hour and 20 minutes delay.
 
 # Hypernews Threads
 * https://hypernews.cern.ch/HyperNews/CMS/get/smops/807.html
