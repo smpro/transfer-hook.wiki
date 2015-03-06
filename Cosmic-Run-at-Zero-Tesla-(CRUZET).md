@@ -7,11 +7,14 @@
 * Ini-files moved by the transfer hook for tier-transfer-off causing the merger to fail
 * Some runs closed with lumicount=0 (added a simple protection and working on a bulletproof protection)
 * Run 233886 aparently missing tranfer logs in Tier0 due to CASTOR rfstat problems
+
 # Issues - week 8
 * Number of typos and bugs when deploying transfers to ECAL and DQM.
+
 # Issues - week 9
 * Observed a bug with transfers to ECAL and DQM - the same file may be submitted for asynchronous copy multiple times if the copy takes longer than the watcher iteration (fixed)
 * A new bug introduced fixing the above bug - DQM files were sent to ECAL
+
 # Issues - week 10
 * Runs are sometimes not properly opened. This was tracked down to a missing call to the DB connection commit function in cases where in the first iteration over the run folder including some data had no data for streams to be transferred to the Tier0. (fixed - pending validation)
 * The offline people are confused by runs with no data, e.g. 236346, *360, *401, *535. They expect trigger scalers in WBM and processing jobs on the Tier0 and are surprised these do not occur.
