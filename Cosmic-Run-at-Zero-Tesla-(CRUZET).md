@@ -20,8 +20,9 @@
 * The offline people are confused by runs with no data, e.g. 236346, *360, *401, *535. They expect trigger scalers in WBM and processing jobs on the Tier0 and are surprised these do not occur.
 * The trigger scalars are same times inserted in WBM with a long delay. For instance run 236764 started at 21:23 CET and stopped at 21:49 CET and the trigger scalars were inserted between 22:56 and 23:05 CET, that is with more than an hour and 20 minutes delay.
 
-# Issues - week 11
+# Notes - week 11
 * For runs with the TIER0_TRANSER_OFF run key, the MiniEoR files are copied to the transfer area were they confuse macroeor.  The macroeor keeps checking if they properly close but they never will because there are no streams copied there.
+* watchAndInject.py runs as a service starting with run 237530 
 
 # Hypernews Threads
 * https://hypernews.cern.ch/HyperNews/CMS/get/smops/807.html
