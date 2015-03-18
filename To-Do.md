@@ -2,11 +2,8 @@
 * Update the view of SM instances so that it works also for mrg* machines in addition to srv-c2c* machines:
   * https://github.com/smpro/transfer-scripts/blob/master/sql/view_instances.sql#L85
   * https://github.com/smpro/transfer-scripts/blob/master/sql/view_instances.sql#L175
-* Require that the number of MiniEoR files is the same as the number of ini files in macroeor
-* Veto eventsRunTotal < eventsInputStreams in macroeor
 * Only transfer runs with some data
 * Include checksums in the Tier0 notifications
-* Use Python standard library for transfer logging
 * Implement config files and command-line arguments for both transfers and bookkeeping
 * Servicify http://www.jejik.com/articles/2007/02/a_simple_unix_linux_daemon_in_python/
 * Package
@@ -18,6 +15,9 @@
 * Merge watchAndInject and eor into a single process
     * simpler, possible
     * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
-* Reduce logging verbosity of watchAndInject
+* Reduce logging verbosity of watchAndInject (ongoing)
 * Use pyconfig for configuration
+* ~~Require that the number of MiniEoR files is the same as the number of ini files in macroeor~~
+* ~~Veto eventsRunTotal < eventsInputStreams in macroeor~~
+* ~~Use Python standard library for transfer logging~~
 * ~~Honor transfer flag~~
