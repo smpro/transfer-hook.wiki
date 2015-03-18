@@ -25,7 +25,7 @@
 * watchAndInject.py runs as a service starting with run 237530 
 
 # Notes - week 12 - March 16-18
-* Updated the transfer hook to use the log files for new file notifications starting with run 238160. The SM page 1 started working and the Stream rates are being displayed in WBM(!) :-) :+1: 
+* Updated the transfer hook to use the log files for new file notifications starting with run 238160 (actually 238159!?). The SM page 1 started working and the Stream rates are being displayed in WBM(!) :-) :+1: 
 
 # Hypernews Threads
 * https://hypernews.cern.ch/HyperNews/CMS/get/smops/807.html
