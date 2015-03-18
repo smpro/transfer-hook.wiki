@@ -1,5 +1,5 @@
 * Put the 60s cool off time before bookkeeper call back in eor.py. It was removed in the commit 5eb3150801d42bfef525c1689d83baa110a67e7c
-* Update the filename of the log file used for inject worker notifications to follow the pattern '''<date>-<hostname>-<instance>.log''', see https://github.com/smpro/transfer-scripts/blob/master/inject/compat/closeFile.pl#L110
+* Update the filename of the log file used for inject worker notifications to follow the pattern `<date>-<hostname>-<instance>.log`, see https://github.com/smpro/transfer-scripts/blob/master/inject/compat/closeFile.pl#L110
 * Make sure that the stream rates are filled in WBM even for runs with the TIER0_TRANSFER_OFF run key(?).
 * Update the view of SM instances so that it works also for mrg* machines in addition to srv-c2c* machines:
   * https://github.com/smpro/transfer-scripts/blob/master/sql/view_instances.sql#L85
