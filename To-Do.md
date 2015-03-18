@@ -1,3 +1,7 @@
+* Make sure that the stream rates are filled in WBM even for runs with the TIER0_TRANSFER_OFF run key(?).
+* Update the view of SM instances so that it works also for mrg* machines in addition to srv-c2c* machines:
+  * https://github.com/smpro/transfer-scripts/blob/master/sql/view_instances.sql#L85
+  * https://github.com/smpro/transfer-scripts/blob/master/sql/view_instances.sql#L175
 * Require that the number of MiniEoR files is the same as the number of ini files in macroeor
 * Veto eventsRunTotal < eventsInputStreams in macroeor
 * Only transfer runs with some data
