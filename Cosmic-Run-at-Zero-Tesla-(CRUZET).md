@@ -26,6 +26,7 @@
 
 # Notes - week 12 - March 16-18
 * Updated the transfer hook to use the log files for new file notifications starting with run 238160 (actually 238159!?). The SM page 1 started working and the Stream rates are being displayed in WBM(!) :-) :+1: 
+* The SM page 1 shows inconsistent counts of injected files in the table "Last Runs" for some runs. For run 238243, 5 injected vs 8 transferred, for run 238243, 20 injected vs 25 transferred. The table "LAST SM INSTANCES" is fine.
 * Updated the configuration to send the DQMEventDisplay stream to the DQM area on 18 March at 10:17, starting with run 238217.
 * The parent service process failed to terminate the watchAndInject and eor processes while updating the configuration above. Sending a terminate signal with `kill -15` didn't kill them either. Had to kill them with `kill -9`.
 
