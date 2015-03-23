@@ -1,9 +1,9 @@
 * For files in the bad area, move also the lock files. Here is an example: 
-  ```bash
-/store/lustre/mergeMacro/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.lock
-/store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.dat
-/store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.jsn
-```
+  ```
+  /store/lustre/mergeMacro/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.lock
+  /store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.dat
+  /store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.jsn
+  ```
 * For eor, require some time (minutes to hours) since the last added metadata JSON before brute-force closing. Re-discuss the closing rules.
 * Put the 60s cool off time before bookkeeper call back in eor.py. It was removed in the commit [5eb315](https://github.com/smpro/transfer-hook/commit/5eb3150801d42bfef525c1689d83baa110a67e7c)
 * Update the filename of the log file used for inject worker notifications to follow the pattern `<date>-<hostname>-<instance>.log`, see https://github.com/smpro/transfer-scripts/blob/master/inject/compat/closeFile.pl#L110
