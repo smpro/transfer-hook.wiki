@@ -1,4 +1,5 @@
-* For files in the bad area, move also the lock files. Here is an example: ```bash
+* For files in the bad area, move also the lock files. Here is an example: 
+```bash
 /store/lustre/mergeMacro/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.lock
 /store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.dat
 /store/lustre/transfer/run238685/bad/run238685_ls0111_streamNanoDST_StorageManager.jsn
