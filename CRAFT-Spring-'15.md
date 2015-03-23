@@ -1,3 +1,7 @@
-19 March 2015 - 25 March 2015
+19 March 2015 - 29 March 2015
 
-# Week 
+# Week 12 - 19-22 March
+* Transfers delayed by files greater than 100 GB taken on Friday evening and transfer system is having hard time to catch up https://hypernews.cern.ch/HyperNews/CMS/get/smops/823.html
+* The PD-L1 rates are delayed for some runs: http://cmsonline.cern.ch/cms-elog/846019 and http://cmsonline.cern.ch/cms-elog/846106
+
+# Week 13 - 23-29 March 
