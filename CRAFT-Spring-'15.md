@@ -4,4 +4,5 @@
 * Transfers delayed by files greater than 100 GB taken on Friday evening and transfer system is having hard time to catch up https://hypernews.cern.ch/HyperNews/CMS/get/smops/823.html
 * The PD-L1 rates are delayed for some runs: http://cmsonline.cern.ch/cms-elog/846019 and http://cmsonline.cern.ch/cms-elog/846106
 
-# Week 13 - 23-29 March 
+# Week 13 - 23-29 March
+* The transfer machine srv-c2c07-16 seems to be in a bad shape. There are signs of rfcp having errors allocating pages using ```dmesg```.
