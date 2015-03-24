@@ -9,6 +9,4 @@
 * Reported by Federico de G.: Recent runs like 238799 are appearing (even with some delay) on our ramdisk, but not on the output disk at: ```/fff/output/transfer/```
 the last one I see there is: 238649
 * Rebooted ```srv-c2c07-16``` on March 23 around 17:30 during the transfers of the run 238752:
-   * The ongoing transfers failed because of wrong sequence of manual interventions.  The correct sequence is: ```service sm stop
-umount /store/lustre
-```
+   * The ongoing transfers failed because of wrong sequence of manual interventions.  The correct sequence is: ```service sm stop; umount /store/lustre```
