@@ -11,3 +11,4 @@ the last one I see there is: 238649
 * Rebooted ```srv-c2c07-16``` on March 23 around 17:30 during the transfers of the run 238752:
    * The ongoing transfers failed because of wrong sequence of manual interventions.  The correct sequence is: ```service sm stop; umount /store/lustre```
    * After the reboot, one has to mount lustre and the DQM by hand:
+* Copy worker crashed at 13:52 on Tuesday 24 March, as a result 238832 has some missing files
