@@ -14,4 +14,4 @@ the last one I see there is: 238649
      ```mount 10.180.9.17:/fff/output /dqmburam``` <br>
      ```mount /bin/mount -t lustre -o flock 10.180.7.44@tcp0,10.180.7.45@tcp0:/cmsfs /store/lustre/```
 * Copy worker crashed at 13:52 on Tuesday 24 March, restarted 15:29, as a result 238832 has some missing files.
-* Inject worker crashed at 03:25:02, restarted transfers at 10:44:40, caught up with data taking by 16:00.
+* Inject worker terminated at 03:25:02, restarted transfers at 10:44:40, caught up with data taking by 16:00.
