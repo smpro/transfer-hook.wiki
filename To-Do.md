@@ -1,3 +1,4 @@
+* Log a WARNING if the trigger rate latency for WBM is too long (> 20s ?).
 * Migrate the copy worker to a mrg* node. Perhaps use two machines for transfers?
 * For files in the bad area, move also the lock files. Here is an example: 
 ```bash
