@@ -37,9 +37,9 @@
     * simpler, possible
     * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
 * Reduce logging verbosity of watchAndInject (ongoing)
-[ ] Use pyconfig for configuration
-[v] ~~Separate the transfers for DQM from the rest of the streams to achieve low latency~~
-[v] ~~Require that the number of MiniEoR files is the same as the number of ini files in macroeor~~
-[v] ~~Veto eventsRunTotal < eventsInputStreams in macroeor~~
-[v] ~~Use Python standard library for transfer logging~~
-[v] ~~Honor transfer flag~~
+* Use pyconfig for configuration
+* ~~Separate the transfers for DQM from the rest of the streams to achieve low latency~~
+* ~~Require that the number of MiniEoR files is the same as the number of ini files in macroeor~~
+* ~~Veto eventsRunTotal < eventsInputStreams in macroeor~~
+* ~~Use Python standard library for transfer logging~~
+* ~~Honor transfer flag~~
