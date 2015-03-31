@@ -1,3 +1,6 @@
+* Separate the transfers for DQM from the rest of the streams to achieve low latency
+* Transfer service should be updated to respond to the kill signal more elegantly
+* Implement the code necessary to split the folders to limit the number of files in a given run both for mergers and the transfer
 * Implement some more functionality in eoscp as suggested by Piet V:
    - calculate adler checksum before copying
    - eoscp
@@ -26,7 +29,7 @@
 * Package
 * Manage
 * Castor -> EOS
-* Clean successfully transferred and handled files
+* Clean successfully transferred and handled files. There is a clean up crone that exists in the old production, which also updates the database and marks them as deleted. 
 * Handle ErrorStream and EventDisplay
 * Handle various destinations (DQM, ECAL, EventDisplay, scratch, null)
 * Merge watchAndInject and eor into a single process
