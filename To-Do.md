@@ -1,3 +1,9 @@
+* Implement some more functionality in eoscp as suggested by Piet V:
+   - calculate adler checksum before copying
+   - eoscp
+   - calculate adler checksum after copying
+   - if checksums are the same print out some "OK"
+   - if checksums are not the same print out "FAIL" and retry just once ...
 * Log a WARNING if the trigger rate latency for WBM is too long (> 20s ?).
 * Migrate the copy worker to a mrg* node. Perhaps use two machines for transfers?
 * For files in the bad area, move also the lock files. Here is an example: 
