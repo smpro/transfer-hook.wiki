@@ -42,4 +42,4 @@
 * ~~Require that the number of MiniEoR files is the same as the number of ini files in macroeor~~
 * ~~Veto eventsRunTotal < eventsInputStreams in macroeor~~
 * ~~Use Python standard library for transfer logging~~
-* ~~Honor transfer flag~~
+* [v] ~~Honor transfer flag~~
