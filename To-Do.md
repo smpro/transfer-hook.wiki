@@ -1,9 +1,9 @@
 # Ready to deploy after splashes
 * Python transfer hook RPM in Puppet
 * Switch DQM deliverer from merger to transfers
-   * Update streams_to_dqm  in =smhookd.conf=
-   * Update the dqm path in =smhookd.conf=
-   * Update the =/dqmburam= mount definition to point to RAM =/fff/input=
+   * Update streams_to_dqm  in smhookd.conf
+   * Update the dqm path in smhookd.conf
+   * Update the /dqmburam mount definition to point to RAM /fff/input
 
 # To-Do
 * Exclude runs with run number > 10^9
