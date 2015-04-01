@@ -1,3 +1,10 @@
+# Ready to deploy after splashes
+* Python transfer hook RPM in Puppet
+* Switch DQM deliverer from merger to transfers
+   * Update streams_to_dqm  in =smhookd.conf=
+   * Update the dqm path in =smhookd.conf=
+   * Update the =/dqmburam= mount definition to point to RAM =/fff/input=
+# Other to-do
 * Exclude runs with run number > 10^9
 * Write tools to make fixing the bookkeeping easier, e.g. give a run number and it would check all the records in the streams table and fix all of them.
 * Transfer service should be updated to respond to the kill signal more elegantly
