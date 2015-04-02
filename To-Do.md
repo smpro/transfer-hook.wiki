@@ -6,8 +6,9 @@
    * Update the /dqmburam mount definition to point to RAM /fff/input
 
 # To-Do
+* Understand and revive the dropbox functionality
 * Write tools to make fixing the bookkeeping easier, e.g. give a run number and it would check all the records in the streams table and fix all of them.
-* Transfer service should be updated to respond to the kill signal more elegantly
+* Transfer service should be updated to respond to the term signal more elegantly
 * Implement the code necessary to split the folders to limit the number of files in a given run both for mergers and the transfer
 * Implement some more functionality in eoscp as suggested by Piet V:
    - calculate adler checksum before copying
