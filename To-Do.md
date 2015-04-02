@@ -6,7 +6,6 @@
    * Update the /dqmburam mount definition to point to RAM /fff/input
 
 # To-Do
-* Exclude runs with run number > 10^9
 * Write tools to make fixing the bookkeeping easier, e.g. give a run number and it would check all the records in the streams table and fix all of them.
 * Transfer service should be updated to respond to the kill signal more elegantly
 * Implement the code necessary to split the folders to limit the number of files in a given run both for mergers and the transfer
@@ -51,3 +50,4 @@
 * ~~Veto eventsRunTotal < eventsInputStreams in macroeor~~
 * ~~Use Python standard library for transfer logging~~
 * ~~Honor transfer flag~~
+* ~~Exclude runs with run number > 10^9~~
