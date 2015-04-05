@@ -4,6 +4,7 @@
    * Update streams_to_dqm  in smhookd.conf
    * Update the dqm path in smhookd.conf
    * Update the /dqmburam mount definition to point to RAM /fff/input
+* Update ```/etc/init.d/functions-storagemanager``` to check for stale lock files during service start.
 
 # To-Do
 * Understand and revive the dropbox functionality
