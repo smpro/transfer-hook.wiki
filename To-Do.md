@@ -5,6 +5,9 @@
    * Update the dqm path in smhookd.conf
    * Update the /dqmburam mount definition to point to RAM /fff/input
 * Update ```/etc/init.d/functions-storagemanager``` to check for stale lock files during service start.
+* Use mrg 25 to transfer old minidaq runs
+   * Update SQL not to loose monitoring info on SM page 1, see below.
+   * Use ```--SETUPLABEL Minidaq --INSTANCE 0 --CHECKSUM xyz``` instead of ```--SETUPLABEL Data --INSTANCE 1 --CHECKSUM 0``` in ```watchAndInject.py```.
 
 # To-Do
 * Understand and revive the dropbox functionality
