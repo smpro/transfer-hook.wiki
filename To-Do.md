@@ -11,6 +11,7 @@
    * Use ```--SETUPLABEL Minidaq --INSTANCE 0 --CHECKSUM xyz``` instead of ```--SETUPLABEL Data --INSTANCE 1 --CHECKSUM 0``` in ```watchAndInject.py```.
 
 # To-Do
+* Use WatchedFileHandler + logrotate for log-file rotation: http://stackoverflow.com/questions/10235220/python-logging-logrotate-options
 * Understand and revive the dropbox functionality
 * Write tools to make fixing the bookkeeping easier, e.g. give a run number and it would check all the records in the streams table and fix all of them.
 * Transfer service should be updated to respond to the term signal more elegantly
@@ -49,7 +50,6 @@
 * Merge watchAndInject and eor into a single process
     * simpler, possible
     * will prevent inconsistencies due to both of them trying to do the same thing simultaneously
-* Reduce logging verbosity of watchAndInject (ongoing)
 * Use pyconfig for configuration
 * ~~Separate the transfers for DQM from the rest of the streams to achieve low latency~~
 * ~~Require that the number of MiniEoR files is the same as the number of ini files in macroeor~~
@@ -57,3 +57,4 @@
 * ~~Use Python standard library for transfer logging~~
 * ~~Honor transfer flag~~
 * ~~Exclude runs with run number > 10^9~~
+* ~~Reduce logging verbosity of watchAndInject~~
